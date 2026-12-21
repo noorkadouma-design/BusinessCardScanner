@@ -83,6 +83,11 @@ The main objective of this project is to demonstrate how OCR and image processin
 
 ## 👩‍💻 Author
 **Nurhan Kadouma**
+<img width="1067" height="832" alt="image" src="https://github.com/user-attachments/assets/9ab51522-99ed-47fd-9ed6-b16ce064a8fb" />
+<img width="937" height="682" alt="image" src="https://github.com/user-attachments/assets/bb70d2f3-2059-4c82-bc97-0d8e6df0784c" />
+<img width="1032" height="832" alt="image" src="https://github.com/user-attachments/assets/e71edf3b-22a0-4806-b84d-14c8ec973722" />
+
+
 
 
 
